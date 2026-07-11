@@ -5,10 +5,10 @@ project(FL_SDK_TEMPLATE)
 set(FL_SDK_PATH ${CMAKE_CURRENT_SOURCE_DIR}/SDK )
 
 #Installation Folder for generator plugin export
-set(FL_INSTALL_GENERATORS_PATH "C:\\Program Files\\Image-Line\\FL Studio 21\\Plugins\\Fruity\\Generators")
+set(FL_INSTALL_GENERATORS_PATH "C:\\Program Files\\Image-Line\\FL Studio 2026\\Plugins\\Fruity\\Generators")
 
 #Installation Folder for Effect plugin plugin export
-set(FL_INSTALL_EFFECTS_PATH "C:\\Program Files\\Image-Line\\FL Studio 21\\Plugins\\Fruity\\Effects")
+set(FL_INSTALL_EFFECTS_PATH "C:\\Program Files\\Image-Line\\FL Studio 2026\\Plugins\\Fruity\\Effects")
 
 #Set compilers. NOTICE: This template only works with VISUAL STUDIO compilers!
 #Behaviour with other compilers (e.g. MinGW) is undefined and could (will) not work.
